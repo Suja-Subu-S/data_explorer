@@ -29,6 +29,7 @@ async function loadProducts() {
         filterProducts();
 
     } catch (error) {
+        productsContainer.innerHTML = "";
         status.textContent = "Error: " + error.message;
     }
 }
@@ -44,7 +45,11 @@ function displayProducts(list) {
 
     productsContainer.innerHTML = list.map(product => `
         <article class="card">
-            <img src="${product.thumbnail}" alt="${product.title}">
+            <img 
+                src="${product.thumbnail}" 
+                alt="${product.title}"
+                onerror="this.src='https://placehold.co/300x200?text=No+Image'"
+            >
             <h3>${product.title}</h3>
             <p>Price: $${product.price}</p>
             <p>Rating: ${product.rating}</p>
