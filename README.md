@@ -44,3 +44,19 @@ Project screenshots are available in the screenshots folder.
 1. Download or clone this repository.
 2. Open the project folder in VS Code.
 3. Run `index.html` using Live Server.
+## Screenshots
+
+### Main Dashboard
+![Main Dashboard](screenshots/data_explorer.png)
+
+### Product Search
+![Search](screenshots/search.png)
+
+### Category Filter
+![Category Filter](screenshots/category%20filter.png)
+
+### Price Sorting
+![Price Sorting](screenshots/price%20sorting.png)
+
+### Product View
+![Product View](screenshots/data_explorer1.png)
