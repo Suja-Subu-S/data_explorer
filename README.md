@@ -34,3 +34,13 @@ https://dummyjson.com/products
 ## Screenshot
 
 Project screenshots are available in the screenshots folder.
+
+## Screenshot
+
+![Data Explorer](screenshots/data_explorer.png)
+
+## How to Run
+
+1. Download or clone this repository.
+2. Open the project folder in VS Code.
+3. Run `index.html` using Live Server.
